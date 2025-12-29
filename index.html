@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARENYX • Acubi Fashion</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <script src="cart.js"></script>
+
+    <!-- navbar -->
+    <nav class="navbar">
+        <ul class="nav-left">
+            <li><a href="arenyx.html">Home</a></li>
+            <li><a href="#shop">Shop</a></li>
+        </ul>
+
+        <div class="nav-logo">
+            <img src="arenyxx.png" alt="Arenyx Logo">
+        </div>
+
+        <ul class="nav-right">
+            <li class="cart-link">
+                <a href="cart.html">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </a>
+            </li>
+
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- hero -->
+    <section class="hero">
+        <img src="acubi.png" class="hero-img">
+        <div class="hero-text">
+            <h1>COOL NEVER FADES</h1>
+            <p>Where bold meets brutal.</p>
+
+            <div class="hero-buttons">
+                <a href="#shop" class="btn-red">Shop Now</a>
+                <a href="#new-arrivals" class="btn-outline">New Arrivals</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- categories -->
+    <section class="categories">
+        <a href="#bestsellers" class="cat-card">Bestsellers</a>
+        <a href="#street" class="cat-card">Street Couture</a>
+        <a href="#newdrops" class="cat-card">New Drops</a>
+        <a href="#accessories" class="cat-card">Accessories</a>
+    </section>
+
+    <section id="shop">
+        <section class="shop-header">
+        <h1>Shop Arenyx</h1>
+        <p>Curated tops, skirts & denim inspired by Y2K and Acubi aesthetics.</p>
+    </section>
+
+    <!-- main layout -->
+    <div class="shop-layout">
+
+        <!-- filter bar -->
+        <aside class="filters">
+            <h3>Filters</h3>
+
+            <label><input type="checkbox"> Tops</label>
+            <label><input type="checkbox"> Jeans</label>
+            <label><input type="checkbox"> Mini Skirts</label>
+            <label><input type="checkbox"> Accessories</label>
+
+            <h4>Price</h4>
+            <label><input type="checkbox"> Under ₹999</label>
+            <label><input type="checkbox"> ₹1000 – ₹1999</label>
+            <label><input type="checkbox"> ₹2000+</label>
+        </aside>
+
+        <!-- products -->
+        <main class="products-grid">
+
+            <div class="product-card">
+                <img src="acubi1.jpg" alt="Top">
+                <h4>Y2K High Waisted Star Jeans</h4>
+                <p class="price">₹799</p>
+                <button class="add-btn">Add to Cart</button>
+                
+            </div>
+
+            <div class="product-card">
+                <img src="acubi2.jpg" alt="Skirt">
+                <h4>Dark Mini Pleated Skirt</h4>
+                <p class="price">₹1199</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="acubi3.jpg" alt="Jeans">
+                <h4>Color Block Halter Neck Top</h4>
+                <p class="price">₹1599</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="acubi4.jpg" alt="Top">
+                <h4>Oversized Jacket</h4>
+                <p class="price">₹899</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+
+            <div class="bs-card">
+                <img src="uh.jpg">
+                <h3>Urban Hoodie</h3>
+                <p class="price">₹1399</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+
+            <div class="bs-card">
+                <img src="slate.jpg">
+                <h3>Slate Gray Tee</h3>
+                <p class="price">₹499</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+
+            <div class="bs-card">
+                <img src="wide.jpg">
+                <h3>Wide Leg Jeans</h3>
+                <p class="price">₹1599</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+
+            <div class="bs-card">
+            <img src="acubi5.jpg" alt="Y2K Jeans">
+            <h3>Slaymate Tank top</h3>
+            <p class="price">₹299</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+  
+        <div class="bs-card">
+            <img src="acubi6.jpg" alt="Y2K Jeans">
+            <h3>Y2K Camo cropped DRaped Neck Top</h3>
+            <p class="price">₹399</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <div class="na-card">
+            <img src="urban.jpg" alt="New Arrival 1">
+            <h3>Urban Shadow Jacket</h3>
+            <p class="price">₹1999</p>
+            <button class="na-btn">Add to Cart</button>
+        </div>
+
+        <div class="na-card">
+            <img src="velvet.jpg" alt="New Arrival 2">
+            <h3>Velvet Noir Pants</h3>
+            <p class="price">₹999</p>
+            <button class="na-btn">Add to Cart</button>
+        </div>
+
+        <div class="na-card">
+            <img src="chrome.jpg" alt="New Arrival 3">
+            <h3>Chrome Edge Tee</h3>
+            <p class="price">₹499</p>
+            <button class="na-btn">Add to Cart</button>
+        </div>
+
+        <div class="na-card">
+            <img src="hoodie.jpg" alt="New Arrival 4">
+            <h3>Scarlet Wave Hoodie</h3>
+            <p class="price">₹1499</p>
+            <button class="na-btn">Add to Cart</button>
+        </div>
+
+        </main>
+    </div>
+    </section>
+
+<!-- new arrivals -->
+<section id="new-arrivals" class="new-arrivals">
+    <h2 class="na-title">✨ New Arrivals ✨</h2>
+
+    <div class="na-grid">
+
+        <div class="na-card">
+            <img src="urban.jpg" alt="New Arrival 1">
+            <h3>Urban Shadow Jacket</h3>
+            <p class="price">₹1999</p>
+            <button class="na-btn">Add to Cart</button>
+        </div>
+
+        <div class="na-card">
+            <img src="velvet.jpg" alt="New Arrival 2">
+            <h3>Velvet Noir Pants</h3>
+            <p class="price">₹999</p>
+            <button class="na-btn">Add to Cart</button>
+        </div>
+
+        <div class="na-card">
+            <img src="chrome.jpg" alt="New Arrival 3">
+            <h3>Chrome Edge Tee</h3>
+            <p class="price">₹499</p>
+            <button class="na-btn">Add to Cart</button>
+        </div>
+
+        <div class="na-card">
+            <img src="hoodie.jpg" alt="New Arrival 4">
+            <h3>Scarlet Wave Hoodie</h3>
+            <p class="price">₹1499</p>
+            <button class="na-btn">Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- bestsellers -->
+    <section id="bestsellers" class="bestsellers">
+    <h2 class="bs-title">Bestsellers</h2>
+
+    <div class="bs-grid">
+
+        <div class="bs-card">
+            <img src="acubi1.jpg" alt="Acubi Top">
+            <h3>Acubi Star Jeans</h3>
+            <p class="price">₹799</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <div class="bs-card">
+            <img src="acubi2.jpg" alt="Acubi Skirt">
+            <h3>Short Grey Skirt</h3>
+            <p class="price">₹499</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <div class="bs-card">
+            <img src="acubi3.jpg" alt="Y2K Jeans">
+            <h3>Color Block Halter Top</h3>
+            <p class="price">₹399</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <div class="bs-card">
+            <img src="acubi4.jpg" alt="Y2K Jeans">
+            <h3>Oversized Jacket</h3>
+            <p class="price">₹599</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <div class="bs-card">
+            <img src="acubi5.jpg" alt="Y2K Jeans">
+            <h3>Slaymate Tank top</h3>
+            <p class="price">₹299</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+        
+        <div class="bs-card">
+            <img src="acubi6.jpg" alt="Y2K Jeans">
+            <h3>Y2K Camo cropped DRaped Neck Top</h3>
+            <p class="price">₹399</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- new drops -->
+<section id="newdrops">
+        <h2 class="bs-title">New Drops</h2>
+
+        <div class="bs-grid">
+            <div class="bs-card">
+                <img src="uh.jpg">
+                <h3>Urban Hoodie</h3>
+                <p class="price">₹1399</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+
+            <div class="bs-card">
+                <img src="slate.jpg">
+                <h3>Slate Gray Tee</h3>
+                <p class="price">₹499</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+
+            <div class="bs-card">
+                <img src="wide.jpg">
+                <h3>Wide Leg Jeans</h3>
+                <p class="price">₹1599</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- street coutoure -->
+    <section id="street">
+        <h2 class="bs-title">Street Couture</h2>
+
+        <div class="bs-grid">
+            <div class="bs-card">
+                <img src="graffiti.jpg">
+                <h3>Graffiti Tee</h3>
+                <p class="price">₹599</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+
+            <div class="bs-card">
+                <img src="over.jpg">
+                <h3>Oversized Bomber</h3>
+                <p class="price">₹2499</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+
+            <div class="bs-card">
+                <img src="loose.jpg">
+                <h3>Loose Fit Pants</h3>
+                <p class="price">₹1199</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- accessories -->
+    <section id="accessories" class="bestsellers">
+        <h2 class="bs-title">Accessories</h2>
+
+        <div class="bs-grid">
+            <div class="bs-card">
+                <img src="silver.jpg">
+                <h3>Silver Chain</h3>
+                <p class="price">₹199</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+
+            <div class="bs-card">
+                <img src="hat.jpg">
+                <h3>Y2K Hat</h3>
+                <p class="price">₹299</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+
+            <div class="bs-card">
+                <img src="metal.jpg">
+                <h3>Glasses</h3>
+                <p class="price">₹199</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+<!-- testimonials -->
+<section class="testimonials">
+        <h2>What Our Girls Say</h2>
+
+        <div class="test-grid">
+            <div class="test-card">
+                <p>“Best fitting jeans ever! ARENYX is unmatched.”</p>
+                <span>— Sana</span>
+            </div>
+
+            <div class="test-card">
+                <p>“The tops are pure Pinterest aesthetic!”</p>
+                <span>— Rhea</span>
+            </div>
+
+            <div class="test-card">
+                <p>“Darkwear collection is *chef’s kiss*.”</p>
+                <span>— Myra</span>
+            </div>
+        </div>
+</section>
+
+    <!-- newsletter -->
+    <section class="newsletter">
+        <h2 id="Join">Join the Darkside</h2>
+        <p>Get exclusive drops & early access.</p>
+
+        <input type="email" placeholder="Enter your email">
+        <button class="btn-red">Subscribe</button>
+    </section>
+
+    <!-- footer -->
+    <footer class="footer">
+        <div class="footer-box">
+            <h3>ARENYX</h3>
+            <p>Fashion Reborn in Darkness.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="#">Return Policy</a>
+            <a href="#">Shipping</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <p class="copyright">© 2025 ARENYX Apparel Co.</p>
+    </footer>
+
+</body>
+</html>

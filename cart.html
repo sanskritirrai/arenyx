@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Your Cart</title>
+<link rel="stylesheet" href="arenyx.css">
+</head>
+
+<body>
+
+    <!-- navbar -->
+    <nav class="navbar">
+        <ul class="nav-left">
+            <li><a href="arenyx.html">Home</a></li>
+            <li><a href="#shop">Shop</a></li>
+        </ul>
+
+        <div class="nav-logo">
+            <img src="arenyxx.png" alt="Arenyx Logo">
+        </div>
+
+        <ul class="nav-right">
+            <li class="cart-link">
+                <a href="cart.html">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </a>
+            </li>
+
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+
+<h2 class="bs-title">Your Cart 🛒</h2>
+
+<div class="shop-layout">
+    <main class="products-grid" id="cart-items"></main>
+</div>
+
+<h3 style="text-align:center; color:#300000;" id="total"></h3>
+
+<script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+let container = document.getElementById("cart-items");
+let total = 0;
+
+if(cart.length === 0){
+    container.innerHTML = "<p style='color:black;'>Your cart is empty.</p>";
+}
+
+cart.forEach((item, index) => {
+    total += item.price;
+
+    container.innerHTML += `
+        <div class="product-card">
+            <h4>${item.name}</h4>
+            <p class="price">₹${item.price}</p>
+            <button class="add-btn" onclick="removeItem(${index})">Remove</button>
+        </div>
+    `;
+});
+
+document.getElementById("total").innerText = "Total: ₹" + total;
+
+function removeItem(index){
+    cart.splice(index,1);
+    localStorage.setItem("cart", JSON.stringify(cart));
+    location.reload();
+}
+</script>
+
+</body>
+</html>
